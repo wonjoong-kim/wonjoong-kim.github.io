@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-📄 Two paper were accepted at [ICLR 2027](https://iclr.cc).
+📄 Two papers were accepted at [ICLR 2027](https://iclr.cc).
